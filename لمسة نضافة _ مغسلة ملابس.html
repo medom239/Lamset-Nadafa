@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>لمسة نضافة | مغسلة ملابس</title>
+<meta name="claude:search" content="صفحة هبوط عربية لمغسلة ملابس اسمها لمسة نضافة (Lamset Nadafa). فيها نبذة عن المغسلة والخدمات والمميزات وطرق التواصل، بتصميم أزرق بترولي وسماوي على أبيض. شبيهة بصفحات الخدمات المحلية مثل مغاسل الملابس والتوصيل.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6FBFC;--surface:#FFFFFF;--text:#12313F;--muted:#46646F;--deep:#0B4A63;--accent:#38B6D8;
+  --soft:#E3F4F9;--line:#D3E6EC;--btn-bg:#0B4A63;--btn-text:#FFFFFF;--hero-from:#E3F4F9;--hero-to:#F6FBFC;
+  color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1A22;--surface:#10262F;--text:#E8F4F8;--muted:#A9C5D0;--deep:#E8F4F8;--accent:#38B6D8;
+    --soft:#12313D;--line:#1F4150;--btn-bg:#38B6D8;--btn-text:#06222D;--hero-from:#0F2B37;--hero-to:#0A1A22;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1A22;--surface:#10262F;--text:#E8F4F8;--muted:#A9C5D0;--deep:#E8F4F8;--accent:#38B6D8;
+  --soft:#12313D;--line:#1F4150;--btn-bg:#38B6D8;--btn-text:#06222D;--hero-from:#0F2B37;--hero-to:#0A1A22;color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.8;font-size:17px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--surface)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{color:var(--deep);line-height:1.35;margin:0}
+h2{font-size:clamp(26px,4vw,36px);font-weight:800}
+.eyebrow{color:var(--muted);font-weight:700;font-size:15px;letter-spacing:.02em}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--btn-bg);color:var(--btn-text);font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--btn-bg);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--deep);border-color:var(--accent)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--deep);font-weight:800;font-size:20px}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;color:var(--text)}
+nav a:hover{background:var(--soft)}
+.menu{display:none;min-width:48px;min-height:48px;border:1px solid var(--line);background:var(--surface);color:var(--deep);border-radius:12px;font:inherit;font-weight:700;cursor:pointer}
+
+.hero{background:linear-gradient(180deg,var(--hero-from),var(--hero-to));padding:64px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,56px);font-weight:800}
+.hero p{color:var(--muted);font-size:19px;max-width:520px;margin:16px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.art{display:flex;justify-content:center}
+.art svg{width:min(100%,360px);height:auto}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.about p{color:var(--muted);margin:14px 0 0}
+.facts{display:grid;gap:12px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-weight:600;color:var(--deep)}
+
+.grid{display:grid;gap:18px;margin-top:32px}
+.services .grid{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--soft);color:var(--deep);font-weight:800;margin-bottom:12px}
+.card h3{font-size:20px;margin-bottom:6px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.features{background:var(--soft)}
+.features .grid{grid-template-columns:repeat(4,1fr)}
+.features .card{background:var(--surface)}
+.features .card .n{background:var(--accent);color:#06222D}
+
+.contact .grid{grid-template-columns:1fr 1fr;align-items:start}
+.ways{display:grid;gap:14px}
+.way{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;text-decoration:none}
+.way b{color:var(--deep)}
+.way span{color:var(--muted);direction:ltr;text-align:right}
+form{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:14px}
+label{font-weight:700;color:var(--deep);display:grid;gap:6px}
+input,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+footer{background:var(--deep);color:#E8F4F8;padding:28px 0;text-align:center;font-size:15px}
+:root[data-theme="dark"] footer{background:#06131A}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) footer{background:#06131A}}
+
+@media (max-width:900px){
+  .services .grid{grid-template-columns:1fr 1fr}
+  .features .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  section{padding:52px 0}
+  .menu{display:block}
+  nav{position:absolute;inset-inline:0;top:72px;background:var(--surface);border-bottom:1px solid var(--line);display:none;padding:10px 20px 16px}
+  nav.open{display:block}
+  nav ul{flex-direction:column}
+  .hero .wrap,.about,.contact .grid,.services .grid,.features .grid{grid-template-columns:1fr}
+  .art{order:-1}
+  .art svg{width:200px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="لمسة نضافة - الصفحة الرئيسية">
+      <svg width="36" height="36" viewBox="0 0 160 160" aria-hidden="true"><path d="M80 12C80 12 28 70 28 106a52 52 0 0 0 104 0C132 70 80 12 80 12Z" fill="#0B4A63"/><path d="M44 108q12-12 24 0t24 0t24 0" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M126 22l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#38B6D8"/></svg>
+      لمسة نضافة
+    </a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">القائمة</button>
+    <nav id="nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="#about">نبذة عنا</a></li>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#features">مميزاتنا</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Lamset Nadafa Laundry</div>
+        <h1>هدومك تستاهل لمسة نضافة</h1>
+        <p>غسيل وكي وتنظيف جاف بعناية بكل قطعة، وتوصيل لحد باب البيت. سلّمنا هدومك وريّح بالك.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">اطلب خدمتك دلوقتي</a>
+          <a class="btn ghost" href="#services">شوف خدماتنا</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 160 160"><path d="M80 12C80 12 28 70 28 106a52 52 0 0 0 104 0C132 70 80 12 80 12Z" fill="#0B4A63"/><path d="M44 108q12-12 24 0t24 0t24 0" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M50 126q12-12 24 0t24 0t12 0" stroke="#38B6D8" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M126 22l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#38B6D8"/><circle cx="140" cy="76" r="6" fill="#38B6D8"/><circle cx="20" cy="70" r="5" fill="#38B6D8"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <div class="eyebrow">نبذة عن المغسلة</div>
+        <h2>نضافة بتبان في التفاصيل</h2>
+        <p>في لمسة نضافة بنتعامل مع هدومك على إنها أمانة. بنفرز كل قطعة حسب نوع القماش واللون، ونختار الطريقة المناسبة لها، وبعدين نكويها ونغلفها بشكل مرتب جاهز للاستلام.</p>
+        <p>هدفنا إنك ترجع هدومك زي ما تحب: نضيفة، ريحتها حلوة، ومتكوية بعناية.</p>
+      </div>
+      <div class="facts">
+        <div class="fact">فرز القطع حسب القماش واللون</div>
+        <div class="fact">غسيل وكي وتغليف مرتب</div>
+        <div class="fact">استلام وتسليم بمواعيد واضحة</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">خدماتنا</div>
+      <h2>كل اللي هدومك محتاجاه</h2>
+      <div class="grid">
+        <div class="card"><div class="n">1</div><h3>غسيل عادي</h3><p>غسيل يومي للملابس بمنظفات مناسبة لكل نوع قماش.</p></div>
+        <div class="card"><div class="n">2</div><h3>غسيل وكي</h3><p>غسيل ثم كي احترافي، والقطع تتسلم جاهزة للبس.</p></div>
+        <div class="card"><div class="n">3</div><h3>كي فقط</h3><p>لو هدومك نضيفة وعايزها متكوية بشكل مرتب.</p></div>
+        <div class="card"><div class="n">4</div><h3>تنظيف جاف</h3><p>للبدل والفساتين والقطع الحساسة اللي مينفعش تتغسل بالماية.</p></div>
+        <div class="card"><div class="n">5</div><h3>ستائر ومفروشات</h3><p>غسيل الستاير والبطاطين والمفروشات الكبيرة.</p></div>
+        <div class="card"><div class="n">6</div><h3>استلام وتوصيل</h3><p>بنستلم الهدوم من بابك ونرجعها لك بعد ما تخلص.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="wrap">
+      <div class="eyebrow">ليه لمسة نضافة؟</div>
+      <h2>مميزات تخليك تثق فينا</h2>
+      <div class="grid">
+        <div class="card"><div class="n">✓</div><h3>عناية بكل قطعة</h3><p>كل قطعة بتتفحص قبل وبعد الغسيل.</p></div>
+        <div class="card"><div class="n">✓</div><h3>خامات آمنة</h3><p>منظفات مناسبة للأقمشة وتحافظ على الألوان.</p></div>
+        <div class="card"><div class="n">✓</div><h3>التزام بالمواعيد</h3><p>بنحدد معاك ميعاد التسليم وبنلتزم بيه.</p></div>
+        <div class="card"><div class="n">✓</div><h3>توصيل لحد البيت</h3><p>وفر وقتك واطلب الخدمة من مكانك.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="eyebrow">تواصل معنا</div>
+      <h2>ابعتلنا وإحنا نرد عليك</h2>
+      <div class="grid">
+        <div class="ways">
+          <a class="way" id="wa-link" href="#contact"><b>واتساب</b><span>01222700061</span></a>
+          <a class="way" href="tel:+201222700061"><b>اتصال مباشر</b><span>01222700061</span></a>
+          <div class="way"><b>العنوان</b><span style="direction:rtl">شارع الجلاء، دمياط، مصر</span></div>
+          <div class="way"><b>مواعيد العمل</b><span style="direction:rtl">كل يوم من 9 صباحًا حتى 10 مساءً</span></div>
+        </div>
+        <form id="form" novalidate>
+          <label for="name">الاسم<input id="name" name="name" autocomplete="name" required></label>
+          <label for="service">الخدمة المطلوبة<input id="service" name="service" placeholder="مثال: غسيل وكي"></label>
+          <label for="msg">تفاصيل الطلب<textarea id="msg" name="msg"></textarea></label>
+          <button class="btn" type="submit">ابعت الطلب على واتساب</button>
+          <div id="note" role="status" style="color:var(--muted);font-size:15px"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© لمسة نضافة (Lamset Nadafa) — جميع الحقوق محفوظة</div></footer>
+
+<script>
+// ضع رقم الواتساب بالصيغة الدولية بدون + أو أصفار، مثال: 201012345678
+var WHATSAPP = "201222700061";
+var menu = document.getElementById("menu"), nav = document.getElementById("nav");
+menu.addEventListener("click", function () {
+  var open = nav.classList.toggle("open");
+  menu.setAttribute("aria-expanded", open ? "true" : "false");
+});
+nav.addEventListener("click", function (e) {
+  if (e.target.tagName === "A") { nav.classList.remove("open"); menu.setAttribute("aria-expanded", "false"); }
+});
+document.getElementById("wa-link").href = "https://wa.me/" + WHATSAPP;
+document.getElementById("form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target, note = document.getElementById("note");
+  if (!f.name.value.trim()) { note.textContent = "من فضلك اكتب اسمك."; f.name.focus(); return; }
+  var text = "أهلاً لمسة نضافة، أنا " + f.name.value.trim() +
+    (f.service.value.trim() ? "\nالخدمة: " + f.service.value.trim() : "") +
+    (f.msg.value.trim() ? "\nالتفاصيل: " + f.msg.value.trim() : "");
+  note.textContent = "جاري تحويلك إلى واتساب…";
+  window.location.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text);
+});
+</script>
+</body>
+</html>
